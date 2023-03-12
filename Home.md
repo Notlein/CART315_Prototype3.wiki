@@ -16,7 +16,7 @@ The goal is to provide mechanics that might be useful when a task cannot be achi
 
 ### Before playtesting
 
-Only the main level has the 'monster' constraint for now. Also, the instructions are unclear as to how you can switch plane (but the player should be able to see quite quickly since it's jump+up, which is often uncousciously done by players. 
+Only the main level has the 'monster' constraint for now. Also, the instructions are unclear as to how you can switch plane, but the player should be able to see quite quickly since it's jump+up, which is often uncousciously done by players. 
 
 ### After playtesting
 
