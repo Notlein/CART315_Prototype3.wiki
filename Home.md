@@ -12,3 +12,5 @@ For this prototype, I will be using the 2D platformer genre along with some deat
 
 Can I make a game that uses mechanics with multiple layers of environment, such that the player can move from one plane to the other? If so, is it a viable way to construct puzzles by placing obstacles along the way?
 
+The goal is to provide mechanics that might be useful when a task cannot be achieved on one plane, while another plane might prove useful. However, each plane has to have its constraint, which is not the case for now, since only the main level has the 'monster' constraint for now. Also, the instructions are unclear as to how you can switch plane (but player should be able to see quite quickly since it's jump+up, which is often uncousciously done by players. 
+
